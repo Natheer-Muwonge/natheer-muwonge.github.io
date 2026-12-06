@@ -9,7 +9,7 @@ My personal portfolio. I'm a computer engineering student at the University of M
 | File | Purpose |
 |------|---------|
 | `index.html` | The whole site: one static page with its styles, scripts, and profile photo |
-| `Natheer-Muwonge-Resume.pdf` | Résumé, downloadable from the site |
+| `Natheer-Muwonge-Resume.pdf` | Resume, downloadable from the site |
 
 ## Contact
 
